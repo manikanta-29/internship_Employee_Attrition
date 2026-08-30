@@ -1,14 +1,63 @@
-# Virtual environments
-.venv/
-venv/
-
-# Python caches
+# =========================
+# Python cache
+# =========================
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Local editor settings
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+ENV/
+env/
+
+# =========================
+# VS Code
+# =========================
 .vscode/
 
+# =========================
+# IDE
+# =========================
+.idea/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Python build files
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Logs / temporary files
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
 # OS files
+# =========================
 .DS_Store
 Thumbs.db
